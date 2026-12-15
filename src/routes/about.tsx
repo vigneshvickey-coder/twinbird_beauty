@@ -6,8 +6,8 @@ import { Reveal } from "@/components/common/Reveal";
 import { SmartImage } from "@/components/common/SmartImage";
 import { images } from "@/data/images";
 
-const title = "About Twin Bird | Beauty Studio & Academy Concept";
-const description = "Learn about the proposed Twin Bird beauty studio and professional academy experience in Dharmapuri, with clearly labelled demo content.";
+const title = "About Twin Bird | Beauty Studio & Academy";
+const description = "Learn about Twin Bird's beauty studio and professional academy experience in Dharmapuri, Tamil Nadu.";
 export const Route = createFileRoute("/about")({ head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }), component: AboutPage });
 
 function AboutPage() {

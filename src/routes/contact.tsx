@@ -8,7 +8,7 @@ import { images } from "@/data/images";
 import { useDemoState } from "@/lib/demo-store";
 
 const title = "Contact Twin Bird | Dharmapuri Beauty Studio Demo";
-const description = "View the general Twin Bird location in Dharmapuri and save a general enquiry in this demo. Official contact details await confirmation.";
+const description = "Contact Twin Bird Beauty Studio & Academy in Dharmapuri for beauty service and course enquiries.";
 export const Route = createFileRoute("/contact")({ head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }, { property: "og:image", content: images.salonInterior.src }, { name: "twitter:image", content: images.salonInterior.src }] }), component: ContactPage });
 
 function ContactPage() {

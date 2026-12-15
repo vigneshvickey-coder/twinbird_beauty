@@ -9,7 +9,7 @@ import { images } from "@/data/images";
 import { useDemoState } from "@/lib/demo-store";
 
 const title = "Twin Bird | Beauty Studio & Professional Academy in Dharmapuri";
-const description = "Discover a premium beauty studio and professional academy concept in Dharmapuri. Explore sample beauty services, training courses, appointments and enquiries.";
+const description = "Discover premium beauty services and professional academy courses at Twin Bird in Dharmapuri. Explore services, courses, appointments and enquiries.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

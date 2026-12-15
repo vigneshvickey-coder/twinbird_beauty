@@ -11,7 +11,7 @@ export function Footer() {
         <div>
           <BrandLogo light />
           <p className="mt-6 max-w-xs font-display text-3xl leading-tight text-primary-foreground/90">Discover your beauty.<br />Build your confidence.</p>
-          <p className="mt-5 text-xs leading-6 text-primary-foreground/60">A provisional brand concept for a beauty studio and professional academy in Dharmapuri, Tamil Nadu.</p>
+          <p className="mt-5 text-xs leading-6 text-primary-foreground/60">Beauty services and professional academy training in Dharmapuri, Tamil Nadu.</p>
         </div>
         <div>
           <h2 className="eyebrow mb-5 text-champagne">Explore</h2>
@@ -46,7 +46,7 @@ export function Footer() {
       </div>
       <div className="border-t border-primary-foreground/15">
         <div className="site-container flex flex-col gap-4 py-5 text-[0.66rem] uppercase tracking-[0.1em] text-primary-foreground/50 md:flex-row md:items-center md:justify-between">
-          <p>© 2026 Twin Bird · Concept demonstration</p>
+          <p>© 2026 Twin Bird · Beauty Studio & Academy</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             <Link to="/privacy" className="hover:text-primary-foreground">Privacy policy</Link>
             <Link to="/terms" className="hover:text-primary-foreground">Terms & conditions</Link>

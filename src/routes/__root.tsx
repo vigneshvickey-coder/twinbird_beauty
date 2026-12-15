@@ -1,9 +1,8 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Outlet, Link, createRootRouteWithContext, useRouter, useLocation, HeadContent, Scripts, type ErrorComponentProps } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { type ReactNode } from "react";
 import { Toaster } from "sonner";
 import appCss from "../styles.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 
 function NotFoundComponent() {
@@ -22,7 +21,6 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
-  useEffect(() => { reportLovableError(error, { boundary: "tanstack_root_error_component" }); }, [error]);
   return (
     <div className="flex min-h-[70vh] items-center justify-center bg-background px-4 py-20">
       <div className="max-w-md text-center">
@@ -43,16 +41,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Twin Bird | Beauty Studio & Professional Academy" },
-      { name: "description", content: "Explore the Twin Bird beauty studio and professional academy concept demo in Dharmapuri, Tamil Nadu." },
-      { name: "author", content: "Twin Bird concept demo" },
+      { name: "description", content: "Discover beauty services and professional training at Twin Bird Beauty Studio & Academy in Dharmapuri, Tamil Nadu." },
+      { name: "author", content: "Twin Bird Beauty Studio & Academy" },
       { property: "og:title", content: "Twin Bird | Beauty Studio & Professional Academy" },
-      { property: "og:description", content: "A premium beauty services and professional training website concept." },
+      { property: "og:description", content: "Beauty services and professional training from Twin Bird in Dharmapuri, Tamil Nadu." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "shortcut icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" },
